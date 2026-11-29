@@ -8,6 +8,15 @@ jobs:
   github-releases-to-discord:
     runs-on: ubuntu-latest
     steps:
+      - name: Release notes without HTML image tags
+        id: notes
+        run: |
+          {
+            echo "body<<EOF"
+            jq -r '.release.body // ""' "$GITHUB_EVENT_PATH" | sed -E 's#<img[^>]*src="([^"]+)"[^>]*>#\1#g; s#!\[[^]]*\]\(([^)]+)\)#\1#g'
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
       - name: Send Discord Notification
         uses: tsickert/discord-webhook@v7.0.0
         with:
@@ -15,4 +24,4 @@ jobs:
           content: |
             **${{ github.event.release.tag_name }}**
             
-            ${{ github.event.release.body }}
+            ${{ steps.notes.outputs.body }}
