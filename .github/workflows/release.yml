@@ -1,0 +1,51 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Zip the packs
+        run: |
+          mkdir out
+          for p in base:Base european:European japanese:Japanese; do
+            (cd "resource-packs/${p%%:*}" && zip -qr9 "../../out/${p#*:}.zip" .)
+          done
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pre=""; [[ "$GITHUB_REF_NAME" == *beta* ]] && pre="--prerelease"
+          gh release create "$GITHUB_REF_NAME" out/*.zip --title "$GITHUB_REF_NAME" --generate-notes $pre
+
+      - name: Modrinth
+        if: ${{ !contains(github.ref_name, 'beta') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run modrinth-publish.yml -f tag="$GITHUB_REF_NAME"
+
+      - name: Release notes for Discord
+        id: notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "body<<EOF"; gh release view "$GITHUB_REF_NAME" --json body -q .body; echo EOF; } >> "$GITHUB_OUTPUT"
+
+      - name: Discord
+        if: ${{ !contains(github.ref_name, 'beta') }}
+        uses: tsickert/discord-webhook@v7.0.0
+        with:
+          webhook-url: ${{ secrets.WEBHOOK_URL }}
+          content: |
+            **${{ github.ref_name }}**
+
+            ${{ steps.notes.outputs.body }}
