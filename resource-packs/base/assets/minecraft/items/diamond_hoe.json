@@ -8,396 +8,403 @@
         "threshold": 0.000640614990391,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/fan"
+          "model": "minecraft:cosmetics/fan"
         }
       },
       {
         "threshold": 0.001281229980782,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/spirit_royal_hat"
+          "model": "minecraft:cosmetics/spirit_royal_hat"
         }
       },
       {
         "threshold": 0.001921844971172,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/spirit_mask"
+          "model": "minecraft:cosmetics/spirit_mask"
         }
       },
       {
         "threshold": 0.002562459961563,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/spirit_chick"
+          "model": "minecraft:cosmetics/spirit_chick"
         }
       },
       {
         "threshold": 0.003203074951954,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/spirit_radish"
+          "model": "minecraft:cosmetics/spirit_radish"
         }
       },
       {
         "threshold": 0.003843689942345,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/frog_man"
+          "model": "minecraft:cosmetics/frog_man"
         }
       },
       {
         "threshold": 0.004484304932735,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/totoro"
+          "model": "minecraft:cosmetics/totoro"
         }
       },
       {
         "threshold": 0.005124919923126,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/kiki_bow"
+          "model": "minecraft:cosmetics/kiki_bow"
         }
       },
       {
         "threshold": 0.005765534913517,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/noface_mask"
+          "model": "minecraft:cosmetics/noface_mask"
         }
       },
       {
         "threshold": 0.006406149903908,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/nausicaa_mask"
+          "model": "minecraft:cosmetics/nausicaa_mask"
         }
       },
       {
         "threshold": 0.007046764894299,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/ashitaka_hood"
+          "model": "minecraft:cosmetics/ashitaka_hood"
         }
       },
       {
         "threshold": 0.007687379884689,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/mononoke_mask"
+          "model": "minecraft:cosmetics/mononoke_mask"
         }
       },
       {
         "threshold": 0.00832799487508,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/straw_hat"
+          "model": "minecraft:cosmetics/straw_hat"
         }
       },
       {
         "threshold": 0.008968609865471,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/patsu_hat"
+          "model": "minecraft:cosmetics/patsu_hat"
         }
       },
       {
         "threshold": 0.009609224855862,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/totoro_umbrella"
+          "model": "minecraft:cosmetics/totoro_umbrella"
         }
       },
       {
         "threshold": 0.010249839846252,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/teto"
+          "model": "minecraft:cosmetics/teto"
         }
       },
       {
         "threshold": 0.010890454836643,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/totoro_white"
+          "model": "minecraft:cosmetics/totoro_white"
         }
       },
       {
         "threshold": 0.011531069827034,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/totoro_blue"
+          "model": "minecraft:cosmetics/totoro_blue"
         }
       },
       {
         "threshold": 0.012171684817425,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/kodama"
+          "model": "minecraft:cosmetics/kodama"
         }
       },
       {
         "threshold": 0.012812299807816,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/jiji"
+          "model": "minecraft:cosmetics/jiji"
         }
       },
       {
         "threshold": 0.013452914798206,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/mei_hat"
+          "model": "minecraft:cosmetics/mei_hat"
         }
       },
       {
         "threshold": 0.014093529788597,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/sophie_hat"
+          "model": "minecraft:cosmetics/sophie_hat"
         }
       },
       {
         "threshold": 0.014734144778988,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/leaf_hat"
+          "model": "minecraft:cosmetics/leaf_hat"
         }
       },
       {
         "threshold": 0.015374759769379,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/leaf_umbrella"
+          "model": "minecraft:cosmetics/leaf_umbrella"
         }
       },
       {
         "threshold": 0.016015374759769,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/rat_bird"
+          "model": "minecraft:cosmetics/rat_bird"
         }
       },
       {
         "threshold": 0.01665598975016,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/calcifer"
+          "model": "minecraft:cosmetics/calcifer"
         }
       },
       {
         "threshold": 0.018577834721332,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/umbrella_white"
+          "model": "minecraft:cosmetics/umbrella_white"
         }
       },
       {
         "threshold": 0.019859064702114,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/soldier_green"
+          "model": "minecraft:cosmetics/soldier_green"
         }
       },
       {
         "threshold": 0.020499679692505,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/soldier_blue"
+          "model": "minecraft:cosmetics/soldier_blue"
         }
       },
       {
         "threshold": 0.021140294682896,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/rifle"
+          "model": "minecraft:cosmetics/rifle"
         }
       },
       {
         "threshold": 0.021780909673286,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/top_hat_black"
+          "model": "minecraft:cosmetics/top_hat_black"
         }
       },
       {
         "threshold": 0.022421524663677,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/top_hat_white"
+          "model": "minecraft:cosmetics/top_hat_white"
         }
       },
       {
         "threshold": 0.023062139654068,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/cane"
+          "model": "minecraft:cosmetics/cane"
         }
       },
       {
         "threshold": 0.023702754644459,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/bowler_hat"
+          "model": "minecraft:cosmetics/bowler_hat"
         }
       },
       {
         "threshold": 0.024343369634849,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/ivy_cap"
+          "model": "minecraft:cosmetics/ivy_cap"
         }
       },
       {
         "threshold": 0.026265214606022,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/oni_horns"
+          "model": "minecraft:cosmetics/oni_horns"
         }
       },
       {
         "threshold": 0.026905829596413,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/kanta_hat"
+          "model": "minecraft:cosmetics/kanta_hat"
         }
       },
       {
         "threshold": 0.028187059577194,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/towel"
+          "model": "minecraft:cosmetics/towel"
         }
       },
       {
         "threshold": 0.028827674567585,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/kamaji_face"
+          "model": "minecraft:cosmetics/kamaji_face"
         }
       },
       {
         "threshold": 0.029468289557976,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/rice_hat"
+          "model": "minecraft:cosmetics/rice_hat"
         }
       },
       {
         "threshold": 0.030108904548366,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/violin"
+          "model": "minecraft:cosmetics/violin"
         }
       },
       {
         "threshold": 0.030749519538757,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/cello"
+          "model": "minecraft:cosmetics/cello"
         }
       },
       {
         "threshold": 0.031390134529148,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/witch_hat"
+          "model": "minecraft:cosmetics/witch_hat"
         }
       },
       {
         "threshold": 0.032030749519539,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/witch_broom"
+          "model": "minecraft:cosmetics/witch_broom"
         }
       },
       {
         "threshold": 0.03267136450993,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/rat_bird_flying"
+          "model": "minecraft:creatures/rat_bird_flying"
         }
       },
       {
         "threshold": 0.03331197950032,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/turnip_head"
+          "model": "minecraft:creatures/turnip_head"
         }
       },
       {
         "threshold": 0.033952594490711,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/sootball"
+          "model": "minecraft:creatures/soot_ball"
         }
       },
       {
         "threshold": 0.034593209481102,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:character/yubaba"
+          "model": "minecraft:creatures/yubaba"
         }
       },
       {
         "threshold": 0.035233824471493,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/sa_car"
+          "model": "minecraft:vehicles/spirited_away_car"
         }
       },
       {
         "threshold": 0.035874439461883,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/ponyo_bucket"
+          "model": "minecraft:cosmetics/ponyo_bucket"
         }
       },
       {
         "threshold": 0.036515054452274,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/ponyo_boat"
+          "model": "minecraft:vehicles/ponyo_boat"
         }
       },
       {
         "threshold": 0.037155669442665,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:character/dancing_star"
+          "model": "minecraft:creatures/dancing_star"
         }
       },
       {
         "threshold": 0.039718129404228,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/servant_headdress"
+          "model": "minecraft:cosmetics/servant_headdress"
         }
       },
       {
         "threshold": 0.040358744394619,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/openbook"
+          "model": "minecraft:cosmetics/openbook"
         }
       },
       {
         "threshold": 0.04099935938501,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/howls_deadbolt"
+          "model": "minecraft:building/howls_door_dial"
         }
       },
       {
         "threshold": 0.0416399743754,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:cosmetic/kds/kiki_radio/main"
+          "model": "minecraft:props/kiki_radio"
         }
       },
       {
-        "threshold": 0.042280589365791,
+        "threshold": 0.04228058936579116,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:cosmetics/sophie_hat_braid"
+        }
+      },
+      {
+        "threshold": 0.042921204356181936,
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/diamond_hoe"
