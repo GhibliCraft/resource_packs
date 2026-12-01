@@ -51,6 +51,17 @@ It is thanks to their dedication and talent that GhibliCraft has become what it 
 
 ------------------------------------------------------------------------
 
+Name: Faithful
+(faithfulpack.net)
+
+Many vanilla textures in this pack are from Faithful 32x or based on it.
+
+Link: https://faithfulpack.net
+License: https://faithfulpack.net/license
+
+
+------------------------------------------------------------------------
+
 Name: Echonix 
 (Planet Minecraft)
 
