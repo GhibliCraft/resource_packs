@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/template_bed_head",
+  "textures": {
+    "east": "minecraft:block/light_gray_bed_head_east",
+    "north": "minecraft:block/light_gray_bed_head_north",
+    "up": "minecraft:block/light_gray_bed_head_up",
+    "west": "minecraft:block/light_gray_bed_head_west"
+  }
+}
