@@ -47,8 +47,8 @@ jobs:
       # merge Base into European and Japanese pack
       - run: |
           mkdir -p out/pack
-          if [ -d resource-packs ]; then cp -r resource-packs/base/. resource-packs/${{ matrix.world }}/. out/pack/
-          else cp -r resource-pack/${{ matrix.world }}/. out/pack/; fi   # 1.20.4 releases: one folder per world, no base
+          if [ -d resource-packs/base ]; then cp -r resource-packs/base/. resource-packs/${{ matrix.world }}/. out/pack/
+          else cp -r resource-packs/${{ matrix.world }}/. out/pack/; fi   # 1.20.4 releases had no base pack
           cd out/pack && zip -qr9 "../GhibliCraft-${{ matrix.title }}-${{ steps.mc.outputs.tag }}.zip" .
 
       - uses: cloudnode-pro/modrinth-publish@v2
