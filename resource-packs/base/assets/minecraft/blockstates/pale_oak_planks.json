@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "": [
+		{ "model": "block/pale_oak_planks" },
+		{ "model": "block/gc_bath_wall/0" },
+		{ "model": "block/gc_bath_wall/1" }
+		]
+    }
+}
