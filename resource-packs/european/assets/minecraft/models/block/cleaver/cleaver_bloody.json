@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/cleaver/template_cleaver",
+	"textures": {
+		"texture": "minecraft:block/custom/textures/cleaver/bloody"
+	}
+}
