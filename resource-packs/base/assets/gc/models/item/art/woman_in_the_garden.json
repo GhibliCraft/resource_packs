@@ -1,0 +1,191 @@
+{
+ "credit": "Giuseppe De Nittis, Woman in the Garden (1881), public domain (Wikimedia Commons); silver frame after Rijksmuseum SK-L-1592 (CC0)",
+ "textures": {
+  "painting": "gc:item/art/woman_in_the_garden",
+  "particle": "gc:item/art/woman_in_the_garden"
+ },
+ "elements": [
+  {
+   "name": "canvas",
+   "from": [
+    -4.0,
+    -4.0,
+    7.75
+   ],
+   "to": [
+    28.0,
+    28.0,
+    8.25
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ],
+     "texture": "#painting"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#painting"
+    },
+    "east": {
+     "uv": [
+      15.9,
+      0,
+      16,
+      16
+     ],
+     "texture": "#painting"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.1,
+      16
+     ],
+     "texture": "#painting"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      0.1
+     ],
+     "texture": "#painting"
+    },
+    "down": {
+     "uv": [
+      0,
+      15.9,
+      16,
+      16
+     ],
+     "texture": "#painting"
+    }
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ]
+  },
+  "gui": {
+   "scale": [
+    0.469,
+    0.469,
+    0.469
+   ],
+   "translation": [
+    -1.875,
+    -1.875,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  "ground": {
+   "translation": [
+    -1.0,
+    1.0,
+    0
+   ],
+   "scale": [
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  "head": {
+   "translation": [
+    -1.8,
+    10.2,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  },
+  "thirdperson_righthand": {
+   "translation": [
+    -1.2,
+    1.8,
+    1
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "thirdperson_lefthand": {
+   "translation": [
+    -1.2,
+    1.8,
+    1
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -15,
+    0
+   ],
+   "translation": [
+    -0.2,
+    0.8,
+    0
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    15,
+    0
+   ],
+   "translation": [
+    -0.2,
+    0.8,
+    0
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  }
+ }
+}

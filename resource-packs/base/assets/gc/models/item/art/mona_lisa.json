@@ -1,0 +1,191 @@
+{
+ "credit": "GhibliCraft European pack art (2021 to 2023), Mona Lisa (c. 1503 to 1519) after Leonardo da Vinci",
+ "textures": {
+  "painting": "gc:item/art/mona_lisa",
+  "particle": "gc:item/art/mona_lisa"
+ },
+ "elements": [
+  {
+   "name": "canvas",
+   "from": [
+    4.0,
+    4.0,
+    7.75
+   ],
+   "to": [
+    20.0,
+    20.0,
+    8.25
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ],
+     "texture": "#painting"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#painting"
+    },
+    "east": {
+     "uv": [
+      15.9,
+      0,
+      16,
+      16
+     ],
+     "texture": "#painting"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0.1,
+      16
+     ],
+     "texture": "#painting"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      0.1
+     ],
+     "texture": "#painting"
+    },
+    "down": {
+     "uv": [
+      0,
+      15.9,
+      16,
+      16
+     ],
+     "texture": "#painting"
+    }
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "rotation": [
+    0,
+    180,
+    0
+   ]
+  },
+  "gui": {
+   "scale": [
+    0.938,
+    0.938,
+    0.938
+   ],
+   "translation": [
+    -3.75,
+    -3.75,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  "ground": {
+   "translation": [
+    -1.0,
+    1.0,
+    0
+   ],
+   "scale": [
+    0.25,
+    0.25,
+    0.25
+   ]
+  },
+  "head": {
+   "translation": [
+    -1.8,
+    10.2,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  },
+  "thirdperson_righthand": {
+   "translation": [
+    -1.2,
+    1.8,
+    1
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "thirdperson_lefthand": {
+   "translation": [
+    -1.2,
+    1.8,
+    1
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -15,
+    0
+   ],
+   "translation": [
+    -0.2,
+    0.8,
+    0
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    15,
+    0
+   ],
+   "translation": [
+    -0.2,
+    0.8,
+    0
+   ],
+   "scale": [
+    0.3,
+    0.3,
+    0.3
+   ]
+  }
+ }
+}
