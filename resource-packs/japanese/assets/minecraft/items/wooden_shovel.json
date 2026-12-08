@@ -8,70 +8,70 @@
         "threshold": 0.117,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_body"
+          "model": "minecraft:creatures/catbus"
         }
       },
       {
         "threshold": 0.133,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_body2"
+          "model": "minecraft:parts/catbus_body2"
         }
       },
       {
         "threshold": 0.15,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_tail"
+          "model": "minecraft:parts/catbus_tail"
         }
       },
       {
         "threshold": 0.167,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_head"
+          "model": "minecraft:parts/catbus_head"
         }
       },
       {
         "threshold": 0.183,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_leg_l"
+          "model": "minecraft:parts/catbus_leg_l"
         }
       },
       {
         "threshold": 0.217,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_leg_r"
+          "model": "minecraft:parts/catbus_leg_r"
         }
       },
       {
         "threshold": 0.233,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_open1"
+          "model": "minecraft:parts/catbus_open1"
         }
       },
       {
         "threshold": 0.25,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_open2"
+          "model": "minecraft:parts/catbus_open2"
         }
       },
       {
         "threshold": 0.267,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_open3"
+          "model": "minecraft:parts/catbus_open3"
         }
       },
       {
         "threshold": 0.283,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/catbus_open4"
+          "model": "minecraft:parts/catbus_open4"
         }
       }
     ],

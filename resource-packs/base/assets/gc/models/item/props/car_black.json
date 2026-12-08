@@ -1,0 +1,6 @@
+{
+ "parent": "gc:item/props/car_empty",
+ "textures": {
+  "6": "minecraft:item/custom/cosmetics/car/car_body_black"
+ }
+}

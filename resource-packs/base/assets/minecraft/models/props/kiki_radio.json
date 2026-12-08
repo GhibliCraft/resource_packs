@@ -218,10 +218,28 @@
 			"rotation": [67.42, -67.53, 89.97],
 			"translation": [-1.5, 1.75, -5.5]
 		},
+		"thirdperson_lefthand": {
+			"rotation": [67.42, -67.53, -90.03],
+			"translation": [3.26, -8.88, -1.09]
+		},
+		"firstperson_righthand": {
+			"rotation": [5, 160, 0],
+			"translation": [0, 10, -2],
+			"scale": [1.2, 1.2, 1.2]
+		},
+		"firstperson_lefthand": {
+			"rotation": [5, 160, 0],
+			"translation": [0, 10, -2],
+			"scale": [1.2, 1.2, 1.2]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
 		"gui": {
 			"rotation": [180, 0, -34],
-			"translation": [8.5, -13, 0],
-			"scale": [2.59, 2.59, 2.59]
+			"translation": [6.56, -10.31, 0],
+			"scale": [2.02, 2.02, 2.02]
 		},
 		"fixed": {
 			"translation": [0, 24.25, -4.5],

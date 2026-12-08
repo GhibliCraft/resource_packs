@@ -8,7 +8,7 @@
         "threshold": 0.00763358778626,
         "model": {
           "type": "minecraft:model",
-          "model": "minecraft:item/custom/hmc_tramway/tramway"
+          "model": "minecraft:vehicles/tramway"
         }
       },
       {
