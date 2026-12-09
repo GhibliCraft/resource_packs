@@ -1,0 +1,110 @@
+{
+    "credit": "KLOGOS - Made with Blockbench",
+    "parent": "minecraft:block/gc_old_lamp",
+    "display": {
+        "fixed": {
+            "rotation": [
+                -90,
+                0,
+                0
+            ],
+            "translation": [
+                0.0,
+                0.0,
+                -14.0
+            ],
+            "scale": [
+                2.5,
+                2.5,
+                2.5
+            ]
+        },
+        "gui": {
+            "rotation": [
+                30,
+                225,
+                0
+            ],
+            "translation": [
+                0.0,
+                -1.134,
+                0.5
+            ],
+            "scale": [
+                0.625,
+                0.625,
+                0.625
+            ]
+        },
+        "ground": {
+            "translation": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "scale": [
+                0.625,
+                0.625,
+                0.625
+            ]
+        },
+        "thirdperson_righthand": {
+            "rotation": [
+                75,
+                45,
+                0
+            ],
+            "translation": [
+                0.0,
+                2.6941,
+                0.7244
+            ],
+            "scale": [
+                0.4688,
+                0.4688,
+                0.4688
+            ]
+        },
+        "firstperson_righthand": {
+            "rotation": [
+                0,
+                45,
+                0
+            ],
+            "translation": [
+                0.0,
+                0.8,
+                0.0
+            ],
+            "scale": [
+                0.5,
+                0.5,
+                0.5
+            ]
+        },
+        "head": {
+            "translation": [
+                0.0,
+                2.0,
+                0.0
+            ],
+            "scale": [
+                1.25,
+                1.25,
+                1.25
+            ]
+        },
+        "on_shelf": {
+            "translation": [
+                0.0,
+                2.0,
+                0.0
+            ],
+            "scale": [
+                1.25,
+                1.25,
+                1.25
+            ]
+        }
+    }
+}
