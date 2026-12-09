@@ -1,0 +1,472 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/wall_clock.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue200"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/tea_towel.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue202"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/young_woman_in_a_hat.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue203"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/a_private_view_at_the_royal_academy.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue204"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/hanging_kitchen_tools.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue205"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/wide_menu.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue206"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/the_garden_at_versailles.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue208"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/the_family_reunion.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue209"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/small_menu.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue20a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/portrait_of_annie_gambart.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue20c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/glade_in_the_forest.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue20d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/blue_curtains.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue20e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/oven_door.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue20f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/horse_rug.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue210"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/tall_menu.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue211"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/rope_and_hooks.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue212"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/georgiana_duchess_of_devonshire.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue214"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/frying_pan.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue215"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/stack_of_papers.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue216"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/june_pastoral.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue217"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/pressure_gauge.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue218"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/paper_notes.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue219"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/hand_towel.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue21a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/tree_bark_3.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue21b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/pine_branches.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue21c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/pine_leaves_left.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue21d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/calligraphy_scroll.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue21e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/hanging_pans.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue21f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/aburaya_sign.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue220"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/pine_leaves_wide.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue222"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/hanging_robes.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue224"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/paper_on_bars.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue225"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/pine_trees.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue226"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/tree_bark_4.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue227"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/tree_bark_2.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue228"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/tree_bark_5.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue229"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/towels.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue22a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/tree_bark_1.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue22b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/kaishun_sign.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue22c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/aburaya_crest.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue22d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/pine_leaves_right.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue22e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/paper_notice.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue22f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/pine_leaves_on_a_trunk.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue230"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/tree_bark_6.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue231"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/no_face_mask.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue232"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/yubabas_portrait.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue235"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/woman_in_the_garden.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue236"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/marie_antoinette_with_a_rose.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue237"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/big_menu.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue238"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/mona_lisa.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue239"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/dolce_far_niente.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue23a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/the_scream.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue23b"
+   ]
+  }
+ ]
+}

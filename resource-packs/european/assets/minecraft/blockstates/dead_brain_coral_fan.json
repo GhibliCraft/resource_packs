@@ -1,0 +1,8 @@
+{
+	"variants": {
+		"": {
+			"model": "minecraft:block/cleaver/cleaver_bloody",
+			"x": 270
+		}
+	}
+}

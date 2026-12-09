@@ -1,0 +1,31 @@
+{
+	"variants": {
+		"candles=1,lit=false": {
+			"model": "minecraft:block/bread_board/bread_board"
+		},
+		"candles=1,lit=true": {
+			"model": "minecraft:block/light_gray_candle_one_candle_lit"
+		},
+		"candles=2,lit=false": {
+			"model": "minecraft:block/bread_board/bread_board",
+			"y": 90
+		},
+		"candles=2,lit=true": {
+			"model": "minecraft:block/light_gray_candle_two_candles_lit"
+		},
+		"candles=3,lit=false": {
+			"model": "minecraft:block/bread_board/bread_board",
+			"y": 180
+		},
+		"candles=3,lit=true": {
+			"model": "minecraft:block/light_gray_candle_three_candles_lit"
+		},
+		"candles=4,lit=false": {
+			"model": "minecraft:block/bread_board/bread_board",
+			"y": 270
+		},
+		"candles=4,lit=true": {
+			"model": "minecraft:block/light_gray_candle_four_candles_lit"
+		}
+	}
+}

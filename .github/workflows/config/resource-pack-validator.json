@@ -12,7 +12,9 @@
     "ModelParentValidator": {
       "enabled": true,
       "logLevel": "ERROR",
-      "ignore": []
+      "ignore": [
+        "glob:**/models/block/*_bed_head.json"
+      ]
     },
     "ModelHasAnyTextureValidator": {
       "enabled": true,

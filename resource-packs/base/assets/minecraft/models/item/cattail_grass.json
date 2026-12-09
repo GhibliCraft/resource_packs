@@ -1,0 +1,4 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {"layer0": "minecraft:block/custom/plants/cattail_grass/grass_01_tinted"}
+}

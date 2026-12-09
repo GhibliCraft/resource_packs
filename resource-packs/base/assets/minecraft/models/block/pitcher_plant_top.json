@@ -1,0 +1,95 @@
+{
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "block/custom/plants/cattail_grass/grass_01_tinted",
+  "grass_01": "block/custom/plants/cattail_grass/grass_01_tinted"
+ },
+ "elements": [
+  {
+   "from": [
+    8,
+    0,
+    -8
+   ],
+   "to": [
+    8.001,
+    16,
+    24
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "y",
+    "angle": 45,
+    "rescale": true
+   },
+   "shade": true,
+   "faces": {
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      8
+     ],
+     "texture": "#grass_01"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      8
+     ],
+     "texture": "#grass_01"
+    }
+   }
+  },
+  {
+   "from": [
+    -8,
+    0,
+    8
+   ],
+   "to": [
+    24,
+    16,
+    8.001
+   ],
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "y",
+    "angle": 45,
+    "rescale": true
+   },
+   "shade": true,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      8
+     ],
+     "texture": "#grass_01"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      8
+     ],
+     "texture": "#grass_01"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+	"variants": {
+		"facing=north": {
+			"model": "minecraft:block/cleaver/cleaver"
+		},
+		"facing=east": {
+			"model": "minecraft:block/cleaver/cleaver",
+			"y": 90
+		},
+		"facing=south": {
+			"model": "minecraft:block/cleaver/cleaver",
+			"y": 180
+		},
+		"facing=west": {
+			"model": "minecraft:block/cleaver/cleaver",
+			"y": 270
+		}
+	}
+}

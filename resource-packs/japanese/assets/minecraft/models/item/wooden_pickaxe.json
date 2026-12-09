@@ -16,35 +16,35 @@
         "damaged": 0,
         "damage": 0.05
       },
-      "model": "item/ghost_normal"
+      "model": "creatures/ghost_normal"
     },
     {
       "predicate": {
         "damaged": 0,
         "damage": 0.0667
       },
-      "model": "item/ghost_tall"
+      "model": "creatures/ghost_tall"
     },
     {
       "predicate": {
         "damaged": 0,
         "damage": 0.0833
       },
-      "model": "item/ghost_short"
+      "model": "creatures/ghost_short"
     },
     {
       "predicate": {
         "damaged": 0,
         "damage": 0.1
       },
-      "model": "item/ghost_long"
+      "model": "creatures/ghost_long"
     },
     {
       "predicate": {
         "damaged": 0,
         "damage": 0.11667
       },
-      "model": "item/spirit_potpan"
+      "model": "props/spirit_pot"
     }
   ]
 }
