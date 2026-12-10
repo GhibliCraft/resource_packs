@@ -16,11 +16,18 @@ jobs:
         with:
           ref: ${{ github.event.release.tag_name || github.ref_name }}
 
-      - name: Zip the packs
+      - name: Get PackSquash
+        run: |
+          curl -fsSL -o ps.zip https://github.com/ComunidadAylas/PackSquash/releases/download/v0.4.1/packsquash-x86_64-unknown-linux-musl.zip
+          unzip -q ps.zip -d ps && chmod +x ps/packsquash
+
+      - name: Squash the packs (lossless)
+        env:
+          SQUASH_THREADS: 4
         run: |
           mkdir out
           for p in base:Base european:European japanese:Japanese; do
-            (cd "resource-packs/${p%%:*}" && zip -qr9 "../../out/${p#*:}.zip" .)
+            .github/scripts/squash.sh "resource-packs/${p%%:*}" "out/${p#*:}.zip" lossless "$PWD/ps/packsquash"
           done
 
       - name: Attach to the release
