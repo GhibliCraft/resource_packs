@@ -467,6 +467,42 @@
    "chars": [
     "\ue23b"
    ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/paper_notes_2.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue201"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/hanging_pans_2.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue207"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/pine_trees_2.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue20b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gc:item/art/paper_notice_2.png",
+   "height": 64,
+   "ascent": 7,
+   "chars": [
+    "\ue213"
+   ]
   }
  ]
 }
